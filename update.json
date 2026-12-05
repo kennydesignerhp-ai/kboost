@@ -1,5 +1,5 @@
 {
-  "version": "0.2.0",
+  "version": "0.3.0",
   "url": "https://raw.githubusercontent.com/kennydesignerhp-ai/kboost/main/kboost.rbz",
-  "notes": "- Icon cho mọi lệnh và hoạt ảnh minh họa khi di chuột\n- Bảng thông số xem trước 2D + dựng thử 3D trực tiếp\n- Chuyển tiếng Việt / English\n- Nút CẬP NHẬT tự tải bản mới"
+  "notes": "- Đổi tên thành KENYVIP, tích hợp Kenny Text 1.3.1 (tab Chữ 3D)\n- Cầu thang theo đường line; lan can, ốp mặt bậc / cổ bậc cho mọi cầu thang\n- Cửa đi / cửa sổ có tham số: khung, cánh, khe hở, ô kính, tay nắm, màu, độ mở\n- Tab LED & Đèn: dải sáng mềm không viền theo line / viền mặt / tấm LED; đèn trần bật tắt, vùng sáng, màu\n- Camera: đường gióng bố cục; Đối xứng qua mặt / cạnh / điểm; Tạo mặt, PullK đục lõi\n- Cài đặt › Phím tắt: gán phím cho từng lệnh; Lệnh nhanh gọi mọi lệnh bằng phím"
 }
